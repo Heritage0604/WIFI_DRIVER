@@ -9,8 +9,8 @@
 
 #include "wifi_sta.h"
 
-#define WIFI_SSID      "ADEGBITE"
-#define WIFI_PASSWORD  "Dunmade2412"
+#define WIFI_SSID      ""
+#define WIFI_PASSWORD  ""
 
 static const char *TAG = "main";
 
