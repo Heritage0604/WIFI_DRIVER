@@ -1,0 +1,113 @@
+############################################################
+# OS junk
+############################################################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################################################
+# Temporary / editor files
+############################################################
+
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+
+############################################################
+# Build output (ESP-IDF + generic)
+############################################################
+
+build/
+**/build/
+
+*.o
+*.a
+*.out
+*.exe
+*.elf
+*.bin
+*.map
+
+flasher_args.json
+
+############################################################
+# ESP-IDF configuration
+############################################################
+
+sdkconfig.old
+sdkconfig.bak
+
+# Uncomment ONLY if you want portable configs:
+# sdkconfig
+
+############################################################
+# ESP-IDF component manager / tool cache
+############################################################
+
+managed_components/
+.espressif/
+components/.idf/
+**/components/.idf/
+
+############################################################
+# CMake generated files
+############################################################
+
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+
+############################################################
+# Python cache / virtual environments
+############################################################
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+
+venv/
+.venv/
+env/
+
+############################################################
+# Language servers / IDE indexing
+############################################################
+
+.clangd/
+.ccls-cache/
+compile_commands.json
+
+############################################################
+# IDE / editor folders
+############################################################
+
+.vscode/
+.devcontainer/
+.idea/
+
+############################################################
+# User-specific workspace files
+############################################################
+
+*.user
+*.workspace
+*.suo
+*.sln.docstates
